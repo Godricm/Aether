@@ -9,6 +9,11 @@ export default defineConfig({
 		assetsInlineLimit: 0,
 		target: process.env.TAURI_PLATFORM == 'windows' ? 'edge108' : ['es2021', 'safari14']
 	},
+	server: {
+		hmr: {
+			overlay: false
+		}
+	},
 	test: {
 		expect: { requireAssertions: true },
 		projects: [

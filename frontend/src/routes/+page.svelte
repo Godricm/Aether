@@ -2,6 +2,14 @@
 	import Counter from './Counter.svelte';
 	import welcome from '$lib/images/svelte-welcome.webp';
 	import welcomeFallback from '$lib/images/svelte-welcome.png';
+	 import {
+    Avatar,
+    Progress,
+    SegmentedControl,
+    Slider,
+    Switch,
+  } from "@skeletonlabs/skeleton-svelte";
+
 </script>
 
 <svelte:head>
@@ -24,7 +32,7 @@
 	<h2>
 		try editing <strong>src/routes/+page.svelte</strong>
 	</h2>
-
+ <button type="button" class="btn preset-tonal-primary">Button</button>
 	<Counter />
 </section>
 
